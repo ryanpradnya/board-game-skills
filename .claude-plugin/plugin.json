@@ -1,0 +1,10 @@
+{
+  "name": "board-game-skills",
+  "description": "Design an original board game, then have blind AI players playtest it in a browser.",
+  "version": "1.0.0",
+  "author": { "name": "Ryan Pradnya", "url": "https://github.com/ryanpradnya" },
+  "homepage": "https://github.com/ryanpradnya/board-game-skills",
+  "repository": "https://github.com/ryanpradnya/board-game-skills",
+  "license": "MIT",
+  "keywords": ["board-game", "tabletop", "game-design", "playtest"]
+}

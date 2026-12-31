@@ -1,0 +1,12 @@
+{
+  "name": "board-game-skills",
+  "description": "Skills for designing and playtesting board games.",
+  "owner": { "name": "Ryan Pradnya", "url": "https://github.com/ryanpradnya" },
+  "plugins": [
+    {
+      "name": "board-game-skills",
+      "source": "./",
+      "description": "Design an original board game, then have blind AI players playtest it in a browser."
+    }
+  ]
+}
