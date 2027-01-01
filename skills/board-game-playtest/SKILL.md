@@ -93,7 +93,7 @@ Invoke the `board-game-designer` skill now, after the play, and use it only as a
 - its prototype must-haves and UX principles (Stage 5), for UI and flow
 - its rulebook standard (5), for the rules
 
-Leave out its default project, its stages, its project files and its first response: you are reviewing a game that exists, not designing one. Do not redesign the game or change its code. Each suggestion is the smallest change that would fix the finding.
+Leave out its default project, its stages, its project files, and its own ways to review and change a game (10 and 11): you are reviewing a game that exists, not designing one. Do not redesign the game or change its code. Each suggestion is the smallest change that would fix the finding.
 
 A few matches between agents show where the game confuses or breaks. They do not prove that it is balanced or fun. Say "in these 2 matches", never "the game is balanced".
 
